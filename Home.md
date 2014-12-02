@@ -1,3 +1,3 @@
 Knowledge Graph Guidelines
-* Numbered arguments
+* [Numbered arguments](Numbered-Arguments)
 * Modifiers
