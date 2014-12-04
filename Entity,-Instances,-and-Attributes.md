@@ -17,6 +17,6 @@ Rules...
 
 **Attribute**
 
-Rules...
+1. An attribute does not have a significant meaning when stands alone
 
 ***
