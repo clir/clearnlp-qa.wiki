@@ -33,6 +33,15 @@ Semantic roles includes 8 different tags:
 
 **AM-EXT**
 
+1. With the DEP label of RB, JJ
+       - Declare as an attribute for the node. The node should have no children(If it does, it should be the next category).
+       - It modifies the VB(its parent for mot of the time) before.
+2. With the DEP label of IN, TO, RBR, RBS, JJR, JJS
+       - Declare as an attribute for the node, including all subtree nodes(phrases).
+       - It modifies the VB(its parent for mot of the time) before.
 
+Exception:
+- Units: Should not have the SRL of AM-EXT (Simply an attribute modifying a noun)
+- '%' sign: Should not have the SRL of AM-EXT (Simply an attribute modifying a noun)
 
 ***
