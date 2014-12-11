@@ -1,1 +1,78 @@
-hello
+* **Light verbs**
+
+In AMR, light verbs do not exist as predicate (roots) of structures. Dobj node is treated as a predicate after transformation to verb form.
+
+_Example_:
+
+`The girl made adjustments to the machine.`
+
+```java
+(a / adjust-01
+   :ARG0 (b / girl)
+   :ARG1 (m / machine))
+```  
+
+_Is it necessary in our structure?_ **Yes**  
+_Is it possible to add this feature to our structure?_ **Likely**  
+
+Comments: How we can transform dobj to verb? Is it possible to get in ClearNLP?
+
+* **Function words**
+
+They don't appear in AMR. For example:
+
+`The killing happened yesterday.`
+
+would produce 
+
+```java 
+(k / kill-01
+   :time (y / yesterday))
+```
+
+_Is it necessary in our structure?_ **No/Maybe**  
+_Is it possible to add this feature to our structure?_ **No**  
+
+Comments: Do we have a list of all function words? It is much longer than list of light verbs. Is there any advantage of not having functional words? (besides less space required to store the data)
+The questions asked can be:
+
+> - What did happen yesterday? (or What happened yesterday?)
+> - When did the killing happen?
+> - Did killing happen yesterday?
+
+* **Conjunctions**
+
+Conjunctions join two separate instances, for instance
+
+`both the boy and the girl`
+
+```java
+(a / and
+   :op1 (b / boy)
+   :op2 (g / girl))
+```
+
+_Is it necessary in our structure?_ **Yes**  
+_Is it possible to add this feature to our structure?_ **Yes**  
+
+Comments: I see a potential of having indexes of conjunction and conjunction item (e.g.: "both" or "and", but could be unified) containing specific indexes as attributes.
+
+* **polarity**
+
+Polarity of the expressions, for instance:
+
+`The boy must not go.`
+
+```java
+(p / permit-01
+   :ARG1 (g / go-02
+            :ARG0 (b / boy))
+   :polarity -)
+```
+
+Currently, our structure will produce _not_ as _AM-NEG_ connected to _go_ instance, which is the same.
+
+_Is it necessary in our structure?_ **No**  
+_Is it possible to add this feature to our structure?_ **Yes**  
+
+Comments: We have already similar guideline for such polarities.
