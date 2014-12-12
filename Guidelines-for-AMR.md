@@ -145,3 +145,31 @@ In AMR they use specific amr-nodes to mark Wh-* words (e.g.: `location (a / amr-
 _Is it necessary in our structure?_ **Maybe**  
 _Is it possible to add this feature to our structure?_ **Yes/Maybe**  
 
+* **Yes/No questions**
+
+AMR uses `:mode' to indicate such questions. For example:
+
+>Did the girl find the boy?
+
+will produce:
+
+```java
+(f / find-01
+   :ARG0 (g / girl)
+   :ARG1 (b / boy)
+   :mode interrogative)
+```
+
+I found this useless in our case, because we will exactly know that question is coming and there is no need to keep specific node to recognize sentence as a question.
+
+_Is it necessary in our structure?_ **No**  
+_Is it possible to add this feature to our structure?_ **Yes**  
+
+* **Articles, plurals, tense, aspect, quotes, hyphens**
+
+AMR does not recognize them, but ClearNLP also provides a lemma form.
+
+_Is it necessary in our structure?_ **No**  
+_Is it possible to add this feature to our structure?_ **Yes**  
+
+
