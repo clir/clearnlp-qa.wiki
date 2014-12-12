@@ -82,10 +82,35 @@ Comments: We have already similar guideline for such polarities.
 AMR distinguishes these two sentected as different:
 
 >The marble is white.
+
 >the white marble
 
 _Is it necessary in our structure?_ **No**  
 _Is it possible to add this feature to our structure?_ **Yes**  
 
 Comments: We probably would like to keep our structure unified in these forms, that (in this example), white always will be an attribute of an argument marble.
+
+* **Modality**
+
+The concept concern using modals like `possible`, `likely`, `obligate-01`, `permit-01`, `recommend-01`, `prefer-01`
+
+As an example: 
+>The boy can go.
+
+>It is possible that the boy goes.
+
+Produces:
+
+```java
+(p / possible
+   :domain (g / go-02
+              :ARG0 (b / boy)))
+```
+
+_Is it necessary in our structure?_ **No**  
+_Is it possible to add this feature to our structure?_ **Maybe**  
+
+Comments: I don't see any point to having such structure in ours. That could be discussed later to support questions that would concern different structures in terms of words (synonyms).
+
+* **Negation**
 
