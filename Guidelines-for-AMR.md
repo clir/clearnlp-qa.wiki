@@ -57,7 +57,7 @@ _Is it possible to add this feature to our structure?_ **Yes**
 
 Comments: I see a potential of having indexes of conjunction and conjunction item (e.g.: "both" or "and", but could be unified) containing specific indexes as attributes.
 
-* **polarity**
+* **Negation**
 
 Polarity of the expressions, for instance:
 
@@ -114,3 +114,4 @@ Comments: I don't see any point to having such structure in ours. That could be 
 
 * **Negation**
 
+>I don’t have any money.
