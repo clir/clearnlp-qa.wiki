@@ -76,3 +76,16 @@ _Is it necessary in our structure?_ **No**
 _Is it possible to add this feature to our structure?_ **Yes**  
 
 Comments: We have already similar guideline for such polarities.
+
+* **Focus**
+
+AMR distinguishes these two sentected as different:
+
+>The marble is white.
+>the white marble
+
+_Is it necessary in our structure?_ **No**  
+_Is it possible to add this feature to our structure?_ **Yes**  
+
+Comments: We probably would like to keep our structure unified in these forms, that (in this example), white always will be an attribute of an argument marble.
+
