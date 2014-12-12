@@ -71,11 +71,37 @@ Polarity of the expressions, for instance:
 ```
 
 Currently, our structure will produce _not_ as _AM-NEG_ connected to _go_ instance, which is the same.
+The only difference is with examples:
 
-_Is it necessary in our structure?_ **No**  
+>Every person failed to eat.
+
+which produces:
+
+```java
+(e / eat-01
+   :polarity -
+   :ARG0 (p / person
+            :mod (e / every)))
+```
+
+or
+
+>the dress is inappropriate
+
+which produces:
+
+```java
+(a / appropriate 
+  :polarity -
+  :domain (d / dress))
+```
+
+In these two examples, having a polarity attribute might be considered as helpful, however, currently I don't see an easy implementation for this feature.
+
+_Is it necessary in our structure?_ **No/Unlikely**  
 _Is it possible to add this feature to our structure?_ **Yes**  
 
-Comments: We have already similar guideline for such polarities.
+Comments: We have already similar guideline for most presented negations in AMR guidelines.
 
 * **Focus**
 
@@ -112,6 +138,10 @@ _Is it possible to add this feature to our structure?_ **Maybe**
 
 Comments: I don't see any point to having such structure in ours. That could be discussed later to support questions that would concern different structures in terms of words (synonyms).
 
-* **Negation**
+* **Wh-questions**
 
->I don’t have any money.
+In AMR they use specific amr-nodes to mark Wh-* words (e.g.: `location (a / amr-unknown))`, `ARG1 (a / amr-unknown))`. I think it's worth to consider if we would like to have something similar (however, the question remains in which form? attribute of the instance, so as an example, `What did the girl find?` would have an instance of __what__, and this instance would have an attribute of __unknown__
+
+_Is it necessary in our structure?_ **Maybe**  
+_Is it possible to add this feature to our structure?_ **Yes/Maybe**  
+
