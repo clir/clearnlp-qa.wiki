@@ -173,3 +173,25 @@ _Is it necessary in our structure?_ **No**
 _Is it possible to add this feature to our structure?_ **Yes**  
 
 
+* **Implicit concepts**
+
+Already covered.
+
+
+* **Main verb “be”**
+
+Most important is quantitative attribute, for example:
+
+`four boys making pies`
+
+```java
+(b / boy
+   :quant 4
+   :ARG0-of (m / make-01
+               :ARG1 (p / pie)))
+```
+
+This feature will be very useful in our structure.
+
+_Is it necessary in our structure?_ **Yes**  
+_Is it possible to add this feature to our structure?_ **Yes**  
