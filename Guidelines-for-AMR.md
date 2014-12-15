@@ -336,3 +336,79 @@ Comments: We already have similar structure (a node can have multiple relations)
 
 * **Quantifiers and scope**
 
+_Is it necessary in our structure?_ **Maybe**  
+_Is it possible to add this feature to our structure?_ **Maybe**  
+
+Comments: Quantifiers should be attribute types.
+
+
+* **Degree**
+
+Comparatives and superlatives are represented by `:degree` and `:compared-to`.
+
+_Is it necessary in our structure?_ **Yes/Maybe**  
+_Is it possible to add this feature to our structure?_ **Don't know**  
+
+Comments: Is it necessary in our structure? More importantly, is it possible to get a proper degree of a word?
+
+
+* **Variables and co-reference**
+
+All `him`, `her` have to be replaced with `he`, `she` etc.
+
+_Is it necessary in our structure?_ **Yes/Maybe**  
+_Is it possible to add this feature to our structure?_ **Don't know**  
+
+Comments: This might be helpful in writing our co-reference tool.
+
+
+* **Possession**
+
+`poss` attribute.
+
+_Is it necessary in our structure?_ **Yes**  
+_Is it possible to add this feature to our structure?_ **Yes**  
+
+
+* **Pertainyms**
+
+_Is it necessary in our structure?_ **No**  
+_Is it possible to add this feature to our structure?_ **Maybe**  
+
+Comments: Needs more research if this is necessary.
+
+
+* **Ordinals**
+
+ordinal forms (e.g.: 2 -> second).
+
+_Is it necessary in our structure?_ **Maybe**  
+_Is it possible to add this feature to our structure?_ **Yes**  
+
+Comments: Needs more research if this is necessary.
+
+
+* **Subsets**
+
+This will help with questions such as: `How many...`.
+
+```java
+(d / die-01
+   :ARG1 (s / soldier
+            :quant 9
+            :subset-of (s3 / soldier
+                           :quant 20)))
+```
+
+is produced by:
+
+>Nine of the twenty soldiers died.
+
+_Is it necessary in our structure?_ **Yes**  
+_Is it possible to add this feature to our structure?_ **Yes**  
+
+Comments: Needs more research if this is necessary.
+
+
+* **Named Entities**
+
