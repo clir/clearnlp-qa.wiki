@@ -195,3 +195,60 @@ This feature will be very useful in our structure.
 
 _Is it necessary in our structure?_ **Yes**  
 _Is it possible to add this feature to our structure?_ **Yes**  
+
+
+* **Nouns that invoke predicates**
+
+AMR tries to maximize the use of OntoNotes predicates. For example, the following structure will be created
+
+```java
+(d / destroy-01
+   :ARG0 (b / boy)
+   :ARG1 (r / room))
+```
+
+for all the following sentences
+
+>The boy destroyed the room.
+
+>The boy’s destruction of the room
+
+>The destruction of the room by the boy
+
+It also works for _-er nouns_
+
+_Is it necessary in our structure?_ **Yes**  
+_Is it possible to add this feature to our structure?_ **Partially**  
+
+
+* **Adjectives that invoke predicates**
+
+Adjectives also can invoke predicates.
+
+The structure:
+
+```java
+(a / attract-01
+   :ARG0 (m / man))
+```
+
+is produced by these sentences: 
+
+>the man is attractive
+
+>the man attracts
+
+_Is it necessary in our structure?_ **Yes**  
+_Is it possible to add this feature to our structure?_ **Maybe**  
+
+
+* **Adverbs with -ly**
+
+All adverbs with _-ly_ are shorten to adjective form (e.g.: quickly -> quick)
+
+_Is it necessary in our structure?_ **Yes**  
+_Is it possible to add this feature to our structure?_ **Maybe**  
+
+Comments: Is it possible in ClearNLP to retrieve adjective form from adverb?
+
+
