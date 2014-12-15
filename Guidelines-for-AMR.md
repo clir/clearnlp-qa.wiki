@@ -304,3 +304,35 @@ Comments: Classification into different attributes has to be done, then **Prepos
 
 * **Relative clauses**
 
+Inverse roles.
+
+_Is it necessary in our structure?_ **Yes**  
+_Is it possible to add this feature to our structure?_ **Already is implemented**  
+
+Comments: ClearNLP gives different dependency tree for `The boy believes.` and `the boy who believes`.
+
+
+* **Multiple relations with the same name**
+
+Having several relations with the same name.
+
+```java
+(b / boy
+   :ARG0-of (w / want-01
+               :ARG1 (b2 / believe-01
+                        :ARG1 (g / girl)))
+   :ARG0-of b2)
+```
+
+for: 
+
+>the boy who wants to believe the girl
+
+_Is it necessary in our structure?_ **Yes/Maybe**  
+_Is it possible to add this feature to our structure?_ **Partially implemented/Maybe**  
+
+Comments: We already have similar structure (a node can have multiple relations), but as in the example, I think it is useful to have multiple relations to boy. 
+
+
+* **Quantifiers and scope**
+
