@@ -260,3 +260,47 @@ _Is it necessary in our structure?_ **No**
 _Is it possible to add this feature to our structure?_ **Maybe**  
 
 
+* **Focus**
+
+Inverse relations are often used for focusing:
+
+```java
+(b / boy
+   :ARG0-of (s / sing-01)
+   :source (c / college))
+```
+
+for:
+
+>The singing boy from the college
+
+>There is a boy from the college who sang.
+
+_Is it necessary in our structure?_ **Yes**  
+_Is it possible to add this feature to our structure?_ **Yes/Likely**  
+
+Comments: I see this feature as useful in QA, however, I don't know how easily can be implemented. Most likely, inverse relations have to be specified and added as a rule in parsing.
+
+
+* **Reification**
+
+Reification is converting a role into a concept.
+
+_Is it necessary in our structure?_ **Maybe/No**  
+_Is it possible to add this feature to our structure?_ **Maybe**  
+
+Comments: AMR guidelines contains multiple rules of converting for different relations, but I don't see any advantage of having such feature.
+
+
+* **Prepositions**
+
+Most prepositions that signal semantic frame elements are dropped in AMR (e.g.: `The nation defaulted in June.` _in_ is dropped and June is time argument)
+
+_Is it necessary in our structure?_ **Yes**  
+_Is it possible to add this feature to our structure?_ **Yes/Likely**  
+
+Comments: Classification into different attributes has to be done, then **Prepositions** could be removed.
+
+
+* **Relative clauses**
+
