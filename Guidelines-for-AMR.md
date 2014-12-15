@@ -412,3 +412,24 @@ Comments: Needs more research if this is necessary.
 
 * **Named Entities**
 
+Set of specific rules that set names of things.
+
+_Is it necessary in our structure?_ **No/Maybe**  
+_Is it possible to add this feature to our structure?_ **Maybe**  
+
+
+* **Special Frames for Roles**
+
+Set of specific rules for roles such as president, CEO or chairman.
+
+_Is it necessary in our structure?_ **No**  
+_Is it possible to add this feature to our structure?_ **Maybe**  
+
+
+* **Exact numbers**
+
+All number are normalized.
+
+_Is it necessary in our structure?_ **Yes*  
+_Is it possible to add this feature to our structure?_ **Yes**  
+
