@@ -252,3 +252,11 @@ _Is it possible to add this feature to our structure?_ **Maybe**
 Comments: Is it possible in ClearNLP to retrieve adjective form from adverb?
 
 
+* **Non-core roles**
+
+AMR introduces multiple roles such as `: source`, `: destination` or `: topic`.
+
+_Is it necessary in our structure?_ **No**  
+_Is it possible to add this feature to our structure?_ **Maybe**  
+
+
