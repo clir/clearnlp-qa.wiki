@@ -433,3 +433,44 @@ All number are normalized.
 _Is it necessary in our structure?_ **Yes*  
 _Is it possible to add this feature to our structure?_ **Yes**  
 
+
+* **Several numbers**
+
+e.g.: `several hundred boys` or `more than 4000 boys`.
+
+_Is it necessary in our structure?_ **Yes*  
+_Is it possible to add this feature to our structure?_ **Yes**  
+
+
+* **Quantities**
+
+Very useful especially in questions regarding dates/numbers etc.
+
+>30 years ago
+
+```java
+(b / before
+   :op1 (n / now)
+   :quant (t / temporal-quantity
+             :unit (y / year)
+             :quant 30))
+```
+
+_Is it necessary in our structure?_ **Yes*  
+_Is it possible to add this feature to our structure?_ **Yes/Likely** 
+
+
+* **Mathematical operators**
+
+_Is it necessary in our structure?_ **Yes*  
+_Is it possible to add this feature to our structure?_ **Yes/Likely** 
+
+Comments: It probably does not have to prioritized, but it would be useful in our QA system.
+
+
+* **Other entities: dates, times, percentages, phone, email, URLs**
+
+_Is it necessary in our structure?_ **Yes*  
+_Is it possible to add this feature to our structure?_ **Yes/Likely** 
+
+Comments: Probably not all of them are necessary, but having major part in our qa system would be useful.
