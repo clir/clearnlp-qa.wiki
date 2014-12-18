@@ -280,6 +280,7 @@ _Is it necessary in our structure?_ **Yes**
 _Is it possible to add this feature to our structure?_ **Yes/Likely**  
 
 Comments: I see this feature as useful in QA, however, I don't know how easily can be implemented. Most likely, inverse relations have to be specified and added as a rule in parsing.
+NOTE: Relativizer (we should not create an instance for relativizers, e.g.: `I know the girl who came to my school`, here "the girl" -> came to my school)
 
 
 * **Reification**
