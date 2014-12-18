@@ -477,8 +477,6 @@ Comments: Probably not all of them are necessary, but having major part in our q
 
 
 
-**Number of necessaries in our structure: ~25/34**
-
-**Number of YESs in _possible to add_ to our structure: ~17/34**
-
-**Number of MAYBEs/Likely in _possible to add_ to our structure: ~11/34**
+**Number of necessaries in our structure: ~25/34**  
+**Number of YESs in _possible to add_ to our structure: ~17/34**  
+**Number of MAYBEs/Likely in _possible to add_ to our structure: ~11/34**  
