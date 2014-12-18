@@ -474,3 +474,9 @@ _Is it necessary in our structure?_ **Yes*
 _Is it possible to add this feature to our structure?_ **Yes/Likely** 
 
 Comments: Probably not all of them are necessary, but having major part in our qa system would be useful.
+
+
+
+**Number of necessaries in our structure: ~25/34**
+**Number of YESs in _possible to add_ to our structure: ~17/34**
+**Number of MAYBEs/Likely in _possible to add_ to our structure: ~11/34**
