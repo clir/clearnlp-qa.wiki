@@ -17,9 +17,9 @@ Identified problems in parsing/solving these questions:
   * Unidentified problem (arith-qs.ij.cnlp)
 * Synonyms (bought, spend). (e.g.: arith-qs.eu) Problem concern 1 + 1 + 1 + 1 + 1
 * Co-reference. Problem concern 1 + 1
-* _and_ as connection between two states (for example: Alyssa paid $ 12.08 for grapes , and $ 9.85 for cherries). Problem concern **unknown (probably > 15)** questions (also arith-qs.fq.cnlp, arith-qs.ig)
-* Predicate is not recognized in question (e.g.: A car company produced 3884 cars in North America and 2871 cars in Europe . How many cars is that in all ? arith-qs.fi). Problem concern 1
-
+* _and_ as connection between two states (for example: Alyssa paid $ 12.08 for grapes , and $ 9.85 for cherries). Problem concern **unknown (probably > 25-30)** questions (also arith-qs.fq.cnlp, arith-qs.ig)
+* Predicate is not recognized in question (e.g.: A car company produced 3884 cars in North America and 2871 cars in Europe . How many cars is that in all ? arith-qs.fi). Problem concern 1  
+* This has not been recognized, but has to be implemented: attributes of containers  
 
 Unidentified errors:
 * _Sara got fast food for lunch . Sara spent $ 5.36 on a hotdog and $ 5.10 on a salad . What was the total of the lunch bill ?_ (arith-qs.ew) (parsing amounts + and, second sum is not connect with semantic labels.   
@@ -42,4 +42,5 @@ Unidentified errors:
 * Mary got fast food for lunch . Mary spent $ 1.08 on soup and $ 4.80 on a salad . Mary paid with a 20 dollar bill . What was the total of the lunch bill ?  
 * For his car , Mike spent $ 118.54 on speakers and $ 106.33 on new tires . Mike wanted 3 CD 's for $ 4.58 but decided not to . In total , how much did Mike spend on car parts ?  (parsing question error)  
 * Joan spent $ 15 on shorts and $ 14.82 on a jacket , and $ 12.51 on a shirt . She went to 3 shops . In total , how much money did Joan spend on clothing ?  (parsing question error)  
+* Alyssa went to 11 soccer games this year , but missed 12 . She went to 13 games last year and plans to go to 15 games next year . How many soccer games will Alyssa go to in all ? (parsing question error)  
 * 
