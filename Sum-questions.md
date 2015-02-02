@@ -8,5 +8,5 @@ Accuracy: **43/114 = 37% of sum questions**
 
 
 Identified problems in parsing/solving these questions:  
-* Difference with __go__ verb (A1/A4 labels). Must perform searching in right subtree for container. Examples: arith-qs.ah, arith-qs.bj.cnlp, arith-qs.bt. This problem concern 6 questions
+* Difference with _go_ verb (A1/A4 labels). Must perform searching in right subtree for container. Examples: arith-qs.ah, arith-qs.bj.cnlp, arith-qs.bt. This problem concern 6 questions
 * 
