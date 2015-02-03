@@ -44,3 +44,8 @@ Unidentified errors:
 * Joan spent $ 15 on shorts and $ 14.82 on a jacket , and $ 12.51 on a shirt . She went to 3 shops . In total , how much money did Joan spend on clothing ?  (parsing question error)  
 * Alyssa went to 11 soccer games this year , but missed 12 . She went to 13 games last year and plans to go to 15 games next year . How many soccer games will Alyssa go to in all ? (parsing question error)  
 * 
+
+
+Well-known problems:
+
+* There were a total of 8 football games this year , 4 are played at night . Keith missed 4 of the games . How many football games did Keith go to in total ? - Here, total was taken as A1. It would be useful to perform search in subtree for any noun that has a dependent of num and that would be a state.
