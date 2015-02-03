@@ -1,10 +1,10 @@
 Current statistics: 
 
 Parsed questions: **157**  
-Correctly answered questions: **43**  
+Correctly answered questions: **48**  
 Incorrectly answered questions: **114**  
 
-Accuracy: **43/114 = 37% of sum questions**
+Accuracy: **43/114 = 42% of sum questions**
 
 
 Identified problems in parsing/solving these questions:  
@@ -48,4 +48,4 @@ Unidentified errors:
 
 Well-known problems:
 
-* There were a total of 8 football games this year , 4 are played at night . Keith missed 4 of the games . How many football games did Keith go to in total ? - Here, total was taken as A1. It would be useful to perform search in subtree for any noun that has a dependent of num and that would be a state.
+* There were a total of 8 football games this year , 4 are played at night . Keith missed 4 of the games . How many football games did Keith go to in total ? - problem with parsing first sentence (total is A1, dependency tree looks strange)
