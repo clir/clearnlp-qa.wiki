@@ -1,10 +1,10 @@
 Current statistics: 
 
 Parsed questions: **157**  
-Correctly answered questions: **48**  
+Correctly answered questions: **66**  
 Incorrectly answered questions: **114**  
 
-Accuracy: **43/114 = 42% of sum questions**
+Accuracy: **66/157 = 42% of sum questions**
 
 
 Identified problems in parsing/solving these questions:  
