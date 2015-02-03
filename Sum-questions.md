@@ -11,7 +11,7 @@ Identified problems in parsing/solving these questions:
 * ~~Difference with _go_ verb (A1/A4 labels). Must perform searching in right subtree for container. Examples: arith-qs.ah, arith-qs.bj.cnlp, arith-qs.bt. This problem concern **6 questions**~~
 * Verbs that change possession (either + or -), (e.g.: _Tim placed 3 pencils in the drawer_). Must recognize these verbs somehow. Examples: arith-qs.an. This problem concern **17 questions**
 * Dependency parsing errors:
-  * _grow_ verb is parsed incorrectly (arith-qs.ap). This problem concern **19 questions**
+  * ~~_grow_ verb is parsed incorrectly (arith-qs.ap). This problem concern **19 questions**~~
   * _served_ verb is parsed incorrectly (is serve.01, should be serve.02, e.g.: arith-qs.av). This problem concern **4 problems**
   * Mix of parameteres in container (e.g.: Jason has 43 blue and 16 red marbles, arith-qs.az), A1 is blue, should be marbles. This problem concern 1 + 
   * Unidentified problem (arith-qs.ij.cnlp)
