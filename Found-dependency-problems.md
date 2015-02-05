@@ -1,3 +1,4 @@
+* conj didn't find
 ```
 1   Sam sam NNP _   2   nsubj   2:A0=PAG                                                                                                       
 2   has have    VBZ pb=have.03  0   root    _
@@ -10,7 +11,7 @@
 9   .   .   .   _   2   punct   _
 ```
 
-
+* 6 is not num
 ```
 1   A   a   DT  _   2   det _                                                                                                                  
 2   restaurant  restaurant  NN  _   3   nsubj   3:A0=PAG
